@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel O. Ayemoni | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hero-container">
+
+    <nav class="navbar">
+<a href="index.html" class="logo">
+    <img src="logo.png" alt="Samuel Logo">
+</a>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="project.html">Projects</a></li>
+
+            <li><a href="planner.html">Planner</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Samuel <br>Ayemoni</h1>
+
+            <p class="intro">
+                I'm a Computer Science student passionate about software
+                development, web technologies and cybersecurity.
+                Welcome to my academic portfolio.
+            </p>
+
+            <a href="project.html" class="btn">View My Work</a>
+               
+            </a>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <img src="real.jpg.jpeg" alt="Samuel">
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<section class="about-preview">
+
+    <h2>About Me</h2>
+
+    <p>
+
+        I am an aspiring software developer with a passion for creating
+        responsive websites, solving real-world problems through technology,
+        and continuously learning new programming skills.
+
+    </p>
+
+</section>
+
+
+
+<section class="services">
+
+    <div class="card">
+
+        <h3>Web Development</h3>
+
+        <p>
+            Building responsive websites using HTML, CSS and JavaScript.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Programming</h3>
+
+        <p>
+            Learning Java, Python and JavaScript while developing practical
+            projects.
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <h3>Cybersecurity</h3>
+
+        <p>
+            Exploring network security and ethical hacking concepts.
+        </p>
+
+    </div>
+
+</section>
+<button onclick="topFunction()" id="topBtn" title="Go to top">
+    ↑
+</button>
+
+<script>
+let topBtn = document.getElementById("topBtn");
+
+window.onscroll = function () {
+
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+
+};
+
+function topFunction() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+</script>
+<footer class="footer">
+
+    <h2>Samuel O. Ayemoni</h2>
+
+    <p>Computer Science Student | Aspiring Software Developer</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="project.html">Projects</a>
+        <a href="planner.html">Planner</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2025 Samuel O. Ayemoni. All Rights Reserved.
+    </p>
+
+</footer>
+</body>
+</html>
